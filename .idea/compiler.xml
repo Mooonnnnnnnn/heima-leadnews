@@ -9,13 +9,13 @@
         <outputRelativeToContentRoot value="true" />
         <module name="heima-file-starter" />
         <module name="heima-leadnews-wemedia-gateway" />
-        <module name="heima-leadnews-user (2)" />
         <module name="heima-leadnews-wemedia" />
+        <module name="heima-leadnews-behavior" />
         <module name="heima-leadnews-feign-api" />
-        <module name="heima-leadnews-user" />
         <module name="heima-leadnews-article" />
-        <module name="heima-leadnews-admin" />
         <module name="heima-leadnews-admin-gateway" />
+        <module name="heima-leadnews-admin" />
+        <module name="heima-leadnews-user" />
         <module name="es-init" />
         <module name="heima-leadnews-schedule" />
         <module name="heima-leadnews-utils" />
@@ -24,6 +24,12 @@
         <module name="heima-leadnews-common" />
         <module name="mongo-demo" />
         <module name="heima-leadnews-model" />
+      </profile>
+      <profile name="Annotation profile for heima-leadnews" enabled="true">
+        <sourceOutputDir name="../heima-leadnews-user/target/generated-sources/annotations" />
+        <sourceTestOutputDir name="../heima-leadnews-user/target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="heima-leadnews-admin" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -47,6 +53,7 @@
       <module name="heima-leadnews-app-gateway" options="-parameters" />
       <module name="heima-leadnews-article" options="-parameters" />
       <module name="heima-leadnews-basic" options="-parameters" />
+      <module name="heima-leadnews-behavior" options="-parameters" />
       <module name="heima-leadnews-common" options="-parameters" />
       <module name="heima-leadnews-feign-api" options="-parameters" />
       <module name="heima-leadnews-gateway" options="-parameters" />
@@ -56,7 +63,6 @@
       <module name="heima-leadnews-service" options="-parameters" />
       <module name="heima-leadnews-test" options="-parameters" />
       <module name="heima-leadnews-user" options="-parameters" />
-      <module name="heima-leadnews-user (2)" options="-parameters" />
       <module name="heima-leadnews-utils" options="-parameters" />
       <module name="heima-leadnews-wemedia" options="-parameters" />
       <module name="heima-leadnews-wemedia (1)" options="-parameters" />

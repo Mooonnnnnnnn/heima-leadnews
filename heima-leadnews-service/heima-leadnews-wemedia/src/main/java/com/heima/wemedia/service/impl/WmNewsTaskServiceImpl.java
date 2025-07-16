@@ -5,7 +5,6 @@ import com.heima.apis.schedule.IScheduleClient;
 import com.heima.model.common.dtos.ResponseResult;
 import com.heima.model.common.enums.TaskTypeEnum;
 import com.heima.model.schedule.dtos.Task;
-import com.heima.model.schedule.pojos.TaskinfoLogs;
 import com.heima.model.wemedia.pojos.WmNews;
 import com.heima.utils.common.ProtostuffUtil;
 import com.heima.wemedia.service.WmNewsTaskService;

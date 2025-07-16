@@ -1,5 +1,5 @@
 server:
-  port: 51801
+  port: 51809
 spring:
   application:
     name: leadnews-admin

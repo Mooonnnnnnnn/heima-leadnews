@@ -24,7 +24,7 @@ public class ArticleHomeController {
      */
     @PostMapping("/load")
     public ResponseResult load(@RequestBody ArticleHomeDto dto){
-        return articleService.load(dto, ArticleConstants.LOADTYPE_LOAD_MORE);
+        return articleService.load2(dto, ArticleConstants.LOADTYPE_LOAD_MORE,true);
     }
 
     /**
